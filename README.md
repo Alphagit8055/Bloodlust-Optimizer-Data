@@ -16,6 +16,20 @@
 </p>
 
 <p align="center">
+  <a href="https://byteryft.netlify.app/"><strong>ByteRyft</strong></a> ·
+  <a href="https://byteryft.netlify.app/"><strong>Guides</strong></a> ·
+  <a href="https://byteryft.netlify.app/alphaos/"><strong>AlphaOS</strong></a> <sub>Windows optimization playbook</sub> ·
+  <a href="https://byteryft.netlify.app/bloodlust-optimizer/"><strong>Bloodlust Optimizer</strong></a> <sub>Windows tuning utility</sub> ·
+  <a href="https://byteryft.netlify.app/about/"><strong>About ByteRyft</strong></a> ·
+  <a href="https://byteryft.netlify.app/contact/"><strong>Contact</strong></a> <sub>Get in touch</sub> ·
+  <a href="https://byteryft.netlify.app/disclaimer/"><strong>Disclaimer</strong></a> <sub>Site policies and disclosures</sub> ·
+  <a href="https://byteryft.netlify.app/search/"><strong>Search guides</strong></a> ·
+  <a href="https://byteryft.netlify.app/contact/"><strong>Request Help</strong></a>
+</p>
+
+<p align="center"><a href="https://byteryft.netlify.app/bloodlust-optimizer/#plans"><strong>View plans</strong></a></p>
+
+<p align="center">
   <img src="https://byteryft.netlify.app/bloodlust/ui-dashboard.webp" alt="Bloodlust Dashboard &amp; Live Telemetry" width="900">
 </p>
 
@@ -155,9 +169,13 @@ Alex, the creator of Bloodlust, also provides paid PC optimization services. Her
 
 Allow a temporary recommendation based on your choice. Nothing is saved, sent or tracked by this feature.
 
+**Allow temporary recommendation**
+
 **What would you like to explore?** Tools and features · Benchmark results
 
 Choose an option to see a suggested section.
+
+**Remove recommendation**
 
 </details>
 
@@ -243,7 +261,7 @@ Prepare a recovery plan, understand settings and test changes on your own PC.
 
 ## ByteRyft
 
-**Explore:** [Home](https://byteryft.netlify.app/) · [Guides](https://byteryft.netlify.app/) · [About](https://byteryft.netlify.app/about/) · [Contact](https://byteryft.netlify.app/contact/) · [Products: AlphaOS](https://byteryft.netlify.app/alphaos/) · [Bloodlust Optimizer](https://byteryft.netlify.app/bloodlust-optimizer/) · [Disclaimer](https://byteryft.netlify.app/disclaimer/)
+**Explore:** [Home](https://byteryft.netlify.app/) · [Guides](https://byteryft.netlify.app/) · [Search guides](https://byteryft.netlify.app/search/) · [About ByteRyft](https://byteryft.netlify.app/about/) · [Contact](https://byteryft.netlify.app/contact/) · [Request Help](https://byteryft.netlify.app/contact/) · [Products: AlphaOS](https://byteryft.netlify.app/alphaos/) *(Windows optimization playbook)* · [Bloodlust Optimizer](https://byteryft.netlify.app/bloodlust-optimizer/) *(Windows tuning utility)* · [Disclaimer](https://byteryft.netlify.app/disclaimer/) *(Site policies and disclosures)*
 
 **Social:** [YouTube](https://www.youtube.com/@radiant_alpha) · [X](https://x.com/gaming2_kings) · [Fiverr](https://www.fiverr.com/techrservices)
 
