@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.webp" alt="Bloodlust Optimizer logo" width="112">
+  <img src="assets/logo.png" alt="Bloodlust Optimizer logo" width="112">
 </p>
 
 <h1 align="center">Bloodlust Optimizer</h1>
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ui-dashboard.webp" alt="Bloodlust Optimizer dashboard with live hardware telemetry" width="900">
+  <img src="assets/ui-dashboard.jpg" alt="Bloodlust Optimizer dashboard with live hardware telemetry" width="900">
 </p>
 
 ## Overview
@@ -55,28 +55,28 @@ No black-box background installers: review every step before a change executes, 
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/ui-one-click.webp" alt="One-Click Optimizer" width="420"><br><strong>01 · One-Click</strong></td>
-    <td align="center"><img src="assets/screens/ui-diy.webp" alt="DIY Optimization" width="420"><br><strong>02 · DIY Optimization</strong></td>
+    <td align="center"><img src="assets/screens/ui-one-click.jpg" alt="One-Click Optimizer" width="420"><br><strong>01 · One-Click</strong></td>
+    <td align="center"><img src="assets/screens/ui-diy.jpg" alt="DIY Optimization" width="420"><br><strong>02 · DIY Optimization</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/ui-hitreg.webp" alt="Hit-Registrations" width="420"><br><strong>03 · Hit-Registrations</strong></td>
-    <td align="center"><img src="assets/screens/ui-network.webp" alt="Network TCP" width="420"><br><strong>04 · Network TCP</strong></td>
+    <td align="center"><img src="assets/screens/ui-hitreg.jpg" alt="Hit-Registrations" width="420"><br><strong>03 · Hit-Registrations</strong></td>
+    <td align="center"><img src="assets/screens/ui-network.jpg" alt="Network TCP" width="420"><br><strong>04 · Network TCP</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/ui-update.webp" alt="Windows Update fixes" width="420"><br><strong>05 · Update fixes</strong></td>
-    <td align="center"><img src="assets/screens/ui-installer.webp" alt="Software installer" width="420"><br><strong>06 · Installer</strong></td>
+    <td align="center"><img src="assets/screens/ui-update.jpg" alt="Windows Update fixes" width="420"><br><strong>05 · Update fixes</strong></td>
+    <td align="center"><img src="assets/screens/ui-installer.jpg" alt="Software installer" width="420"><br><strong>06 · Installer</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/ui-coreparking.webp" alt="Core parking" width="420"><br><strong>07 · Core parking</strong></td>
-    <td align="center"><img src="assets/screens/ui-power.webp" alt="Power plans" width="420"><br><strong>08 · Power plans</strong></td>
+    <td align="center"><img src="assets/screens/ui-coreparking.jpg" alt="Core parking" width="420"><br><strong>07 · Core parking</strong></td>
+    <td align="center"><img src="assets/screens/ui-power.jpg" alt="Power plans" width="420"><br><strong>08 · Power plans</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/ui-esports.webp" alt="Esports Mode" width="420"><br><strong>09 · Esports Mode</strong></td>
-    <td align="center"><img src="assets/screens/ui-prime.webp" alt="Prime Priority Mode" width="420"><br><strong>10 · Prime Priority</strong></td>
+    <td align="center"><img src="assets/screens/ui-esports.jpg" alt="Esports Mode" width="420"><br><strong>09 · Esports Mode</strong></td>
+    <td align="center"><img src="assets/screens/ui-prime.jpg" alt="Prime Priority Mode" width="420"><br><strong>10 · Prime Priority</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/ui-settings.webp" alt="Settings" width="420"><br><strong>11 · Settings</strong></td>
-    <td align="center"><img src="assets/screens/ui-wallpaper.webp" alt="Desktop wallpapers" width="420"><br><strong>12 · Wallpapers</strong></td>
+    <td align="center"><img src="assets/screens/ui-settings.jpg" alt="Settings" width="420"><br><strong>11 · Settings</strong></td>
+    <td align="center"><img src="assets/screens/ui-hardware.jpg" alt="System &amp; Hardware Monitor" width="420"><br><strong>12 · System &amp; Hardware Monitor</strong></td>
   </tr>
 </table>
 
